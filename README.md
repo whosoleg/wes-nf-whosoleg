@@ -53,8 +53,6 @@ The pipeline consists of the following stages:
 ### 6. Variant Calling (per sample)
 - Calls germline variants using **GATK HaplotypeCaller** in **GVCF mode**
 
----
-
 ### 7. Combining Samples
 
 Two cohort modes are supported:
@@ -70,8 +68,6 @@ Two cohort modes are supported:
 
 ### 8. Joint Genotyping
 - Performs joint genotyping with **GATK GenotypeGVCFs**
-
----
 
 ### 9. Variant Filtering
 
@@ -98,7 +94,6 @@ Two filtering strategies are available:
 ### 11. Selecting variants
 - Remove all variants which **did not pass** applied filters
 - Implemented with **GATK SelectVariants**
----
 
 ### 12. Variant-Level Quality Control
 
@@ -108,8 +103,6 @@ Two filtering strategies are available:
 #### 12.2 Cohort QC
 - Generates variant statistics using **bcftools stats**
 - Produces `.stats` files with summary metrics
-
----
 
 ### 13. Functional Annotation
 
