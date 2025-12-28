@@ -1,0 +1,56 @@
+############################
+# Nextflow runtime
+############################
+work/
+.nextflow/
+.nextflow.log
+.nextflow.log.*
+
+############################
+# Execution reports
+############################
+timeline.html
+report.html
+trace.txt
+
+############################
+# Jupyter
+############################
+.ipynb_checkpoints/
+
+############################
+# Data & results
+############################
+data/
+results/
+output/
+
+############################
+# Logs
+############################
+*.log*
+
+############################
+# Environments
+############################
+.env
+*.env
+conda/
+.envs/
+
+############################
+# OS / editors
+############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+############################
+# Credentials (safety net)
+############################
+*.key
+*.pem
+*.crt
+credentials*
+secrets*
